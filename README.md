@@ -1,42 +1,52 @@
+<div align="center">
+
+<img src="banner.svg" alt="شهد تك" width="100%"/>
+
+</div>
+
 <div dir="rtl" align="center">
 
 # أهلًا، أنا شهد 👋
 
-**مصممة ومطوّرة حلول تقنية — أحوّل الفكرة إلى منتج واضح وسهل الاستخدام**
+**أبسّط التقنية بالعربي: مواقع، أنظمة، ومنصات تفهمها الشركات الصغيرة وتشتغل بها**
 
-`UX/UI` · `منصات عربية RTL` · `Next.js` · `TypeScript` · `Tailwind`
+[![الموقع](https://img.shields.io/badge/shtecno.com-0B1B4D?style=for-the-badge&logo=googlechrome&logoColor=FFD60A)](https://shtecno.com/)
+[![جدة](https://img.shields.io/badge/جدة-FFD60A?style=for-the-badge&logo=googlemaps&logoColor=0B1B4D)](https://shtecno.com/contact/)
+[![ابدأ مشروعك](https://img.shields.io/badge/ابدأ_مشروعك-3366FF?style=for-the-badge)](https://shtecno.com/start-project/)
 
 </div>
 
 <div dir="rtl">
 
-## ما الذي أعمل عليه
+## ماذا أقدّم
 
-- 🧩 **تصميم وبناء منصات عربية** بواجهات من اليمين لليسار، مع اهتمام بتفاصيل التجربة والنصوص والحالات
-- 🏛️ **حلول للجهات والمؤسسات**: إدارة المزايا والخدمات وربطها بالموظفين
-- 🚀 **من التصميم إلى التسليم**: شاشات جاهزة وملف تسليم يستلمه المطوّر ويبني عليه مباشرة
+- 🌐 **تصميم وبرمجة المواقع** باللغة العربية وبتجربة استخدام واضحة
+- ⚙️ **أنظمة مخصصة وERP** للشركات الصغيرة والمتوسطة
+- 🔎 **SEO وإدارة السوشال ميديا** لمن يريد أن يُرى ويُعرف
+- 🎨 **تصميم UX/UI** من الفكرة إلى شاشات جاهزة وملف تسليم للمطوّر
 
 ## مشاريع مختارة
 
 | المشروع | الوصف | الرابط |
 |---|---|---|
-| **مزايا** | منصة لإدارة مزايا الموظفين: حزمة مزايا تحددها الجهة، وإضافات بخصم بموافقة صريحة، وأربعة أدوار (موظف، مدير جهة، مقدّم خدمة، مدير منصة). تصميم كامل من 32 شاشة | [عرض مباشر](https://shaha-jpg.github.io/mazaya-ux/) · [الكود](https://github.com/shaha-jpg/mazaya-ux) |
-| **شهد حلول تقنية** | حلول تقنية | [المستودع](https://github.com/shaha-jpg/shahadtech) |
+| **مزايا** | منصة لإدارة مزايا الموظفين: حزمة تحددها الجهة، وإضافات بخصم بموافقة صريحة، وأربعة أدوار. تصميم كامل من 32 شاشة | [عرض مباشر](https://shaha-jpg.github.io/mazaya-ux/) · [الكود](https://github.com/shaha-jpg/mazaya-ux) |
+| **شهد حلول تقنية** | الموقع الرئيسي | [shtecno.com](https://shtecno.com/) |
 
 ## الأدوات
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-0B1B4D?style=flat&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3366FF?style=flat&logo=typescript&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-0B1B4D?style=flat&logo=tailwindcss&logoColor=FFD60A)
+![Prisma](https://img.shields.io/badge/Prisma-3366FF?style=flat&logo=prisma&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0B1B4D?style=flat&logo=postgresql&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-FFD60A?style=flat&logo=wordpress&logoColor=0B1B4D)
 
 ## إحصاءات GitHub
 
 <div align="center">
 
-![إحصاءات](https://github-readme-stats.vercel.app/api?username=shaha-jpg&show_icons=true&hide_border=true&theme=default)
-![اللغات](https://github-readme-stats.vercel.app/api/top-langs/?username=shaha-jpg&layout=compact&hide_border=true)
+![إحصاءات](https://github-readme-stats.vercel.app/api?username=shaha-jpg&show_icons=true&hide_border=true&bg_color=0B1B4D&title_color=FFD60A&text_color=FFFFFF&icon_color=3366FF)
+![اللغات](https://github-readme-stats.vercel.app/api/top-langs/?username=shaha-jpg&layout=compact&hide_border=true&bg_color=0B1B4D&title_color=FFD60A&text_color=FFFFFF)
 
 </div>
 
